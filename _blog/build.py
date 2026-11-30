@@ -589,6 +589,18 @@ def update_landing(cfg, entries):
     write(cfg["landing"], replace_block(s, start, end, block))
 
 
+def update_llms(app, entries):
+    """List the app's posts in /llms.txt, the plain-text site index AI assistants read."""
+    if not os.path.exists(os.path.join(ROOT, "llms.txt")):
+        return
+    s = read("llms.txt")
+    start, end = f"<!-- blog:{app}:llms:start -->", f"<!-- blog:{app}:llms:end -->"
+    if start not in s:
+        return
+    lines = "\n".join(f"- [{p['title']}]({SITE}{p['url']}): {p['description']}" for p in entries)
+    write("llms.txt", replace_block(s, start, end, f"{start}\n{lines}\n{end}"))
+
+
 def build(app):
     cfg = APPS[app]
     src = os.path.join(ROOT, "_blog", "posts", app)
@@ -604,6 +616,7 @@ def build(app):
     write(f"{cfg['blog_dir']}/feed.xml", render_feed(cfg, entries))
     update_sitemap(app, cfg, posts)
     update_landing(cfg, entries)
+    update_llms(app, entries)
     print(f"{app}: {len(posts)} posts, {len(entries)} on the blog page")
 
 

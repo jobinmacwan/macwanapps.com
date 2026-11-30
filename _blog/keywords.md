@@ -1,62 +1,98 @@
-# Keyword research: how topics are chosen
+# Keyword research and SEO/AEO rules
 
-Last run: 25 Nov 2026, with `python3 _blog/keywords.py canada` (Google
-autocomplete, Canada) and `python3 _blog/keywords.py walkfirst` (US).
-About 1,200 Canada phrases and 2,400 WalkFirst phrases came back.
+Last full run: 30 Nov 2026. Canada: about 2,000 phrases (Google gl=ca +
+DuckDuckGo). WalkFirst: about 3,000 phrases (gl=us + DuckDuckGo). Raw output
+isn't committed; rerun `python3 _blog/keywords.py canada|walkfirst`.
 
-## Method
+## Free tools, and what each is for
 
-1. **Autocomplete expansion.** For each seed ("canadian citizenship test",
-   "walking for weight loss", ...) ask Google for completions of the seed,
-   the seed + each letter a-z, and question forms ("how ...", "can ...").
-   A phrase that appears for many prompts and near the top is one people
-   type a lot. Autocomplete shows the exact wording people use, but not
-   volumes.
-2. **Cluster.** Group phrases by intent (ceremony, interview, oath, weight
-   loss, app blockers, ...). Clusters with the most and highest-ranked
-   phrases go first. One post per intent, so pages don't compete with each
-   other.
-3. **Check the competition.** Look at who ranks now. Government pages and
-   Wikipedia own head terms ("canadian citizenship test"); specific
-   questions ("what to bring to citizenship ceremony") are winnable.
-4. **Match a page type to the intent.**
-   - Pillar pages answer the whole subject: `/en/test-guide/`,
-     `/en/practice-test/`.
-   - Blog posts go deep on one question and link back to the pillar.
-5. **Write to the phrase.** Title and H1 use the searched words; the
-   "In short" box answers it in the first 100 words; H2s and FAQs use the
-   other phrasings from the same cluster.
-6. **Measure and adjust.** Once pages are live, Google Search Console and
-   Bing Webmaster Tools show real impressions, clicks and positions. Every
-   month: rewrite titles of pages with impressions but few clicks, then
-   add posts for queries that show up but have no page yet.
+| Tool | Free? | What it tells us | Used |
+|---|---|---|---|
+| Google autocomplete (`keywords.py`) | Yes | The exact words people type, and which variants are common | Every run |
+| DuckDuckGo autocomplete (`keywords.py`) | Yes | A second engine; a phrase suggested by both is stronger | Every run |
+| Results-page check (web search) | Yes | Who ranks now: government, big brands, small blogs, forums. Decides whether a keyword is winnable | Per topic |
+| Google Search Console | Yes, needs the site verified | Real impressions, clicks and positions for our pages | After launch (Jobin sets up once) |
+| Bing Webmaster Tools | Yes, needs the site verified | Real Bing data and a keyword tool with volumes. Bing feeds ChatGPT search and Copilot | After launch (Jobin sets up once) |
+| Google Keyword Planner | Yes with a Google Ads account (no spend) | Monthly search volume ranges | Optional, Jobin's account |
+| Google Trends | Yes | Relative interest over time | Blocks cloud servers; check by hand if needed |
 
-## Canada clusters (biggest first)
+Autocomplete gives wording, not volume. Search Console gives volume and
+position once pages are live, and it decides what we rewrite.
 
-| Cluster | Example phrases people type | Page |
-|---|---|---|
-| Ceremony | how long is the canadian citizenship ceremony; documents required for oath ceremony; citizenship ceremony dress code; virtual citizenship ceremony | `canadian-citizenship-ceremony` (done) |
-| Discover Canada | discover canada pdf; discover canada summary; discover canada important dates; discover canada audio | `discover-canada-study-plan` (done); more posts below |
-| Practice questions | canadian citizenship test questions and answers pdf 2026; citizenship test canada practice free | `/en/practice-test/` (pillar) |
-| Oath | what is the oath to become a canadian citizen; oath king charles; swear or affirm | to write |
-| Interview | is there an interview for canadian citizenship; citizenship interview questions; what happens after the interview | to write |
-| Online test | can you take the test online; does the test record audio / your screen; how does the test look | `/en/test-guide/` (pillar); a focused post later |
-| After the ceremony | what happens after the ceremony; passport after citizenship; citizenship certificate | to write |
-| Requirements | who is exempt from the test; age 55; language requirement | to write |
-| Hard / fail | is the canadian citizenship test hard; what happens if you fail | `fail-canadian-citizenship-test` (done) |
-| Timeline | how long after the test for the oath; test to oath timeline | to write |
+## How a topic is chosen
 
-## WalkFirst clusters (biggest first)
+1. **Demand.** Phrases that both engines suggest, for many prompts, near
+   the top. Cluster by intent; one post per intent.
+2. **Winnability.** Look at the top results. If the page is all
+   government sites and national health brands, go for a narrower phrase.
+   If small sites and forums rank (CitizenPass, CanadaVisa forum, vendor
+   blogs), a focused, sourced post can win.
+3. **App fit.** Prefer topics where the app is a natural next step
+   (test prep, audio study, app blockers), but cover the whole journey
+   (interview, ceremony, oath) because that traffic links to the app too.
+4. **No cannibalisation.** One page per intent. Canada's
+   `/en/test-guide/` and `/en/practice-test/` own "how the test works" and
+   "practice test"; posts link to them instead of repeating them.
 
-| Cluster | Example phrases | Page |
-|---|---|---|
-| Walking for weight loss | walking for weight loss plan; steps a day to lose weight; is walking better than running for weight loss | to write (top priority) |
-| Phone addiction | phone addiction symptoms; phone addiction help; does phone addiction cause anxiety | to write |
-| App blockers | do app blockers work; app blocker iphone; free app blocker | to write (closest to a download) |
-| Steps a day | steps a day for health; average steps a day; does 10k steps count as exercise | older posts cover this; refresh them |
-| Stop scrolling | how to stop scrolling on social media; stop scrolling app | `stop-doomscrolling` (older post) |
-| Walking after eating | walking after eating benefits; how long after eating should you walk; digestion | `walking-after-eating-blood-sugar` (done) |
-| Screen time | screen time iphone; what screen time is healthy | older posts; refresh |
+## Where keywords go in a post (SEO)
 
-Noise to ignore: TV shows ("walking dead", "screen time" films), memes,
-unrelated products.
+- **Primary keyword**, exactly as people type it, in: the slug, `seo_title`
+  (60 characters or fewer, keyword first), the H1 `title`, the first
+  sentence of the "In short" box, and the meta `description`.
+- **Secondary keywords** in the H2s and body, written naturally. Never
+  stuff; a phrase that reads badly gets reworded.
+- **Questions** from the brief become question-style H2s or FAQ entries,
+  each answered in the first one or two sentences under it.
+- **Internal links**: 2+ to related posts, 1 to the pillar page, anchor
+  text using the target page's primary keyword.
+- **Freshness**: when a post changes, set `updated:`; the builder writes
+  `dateModified` and the sitemap date.
+
+## Answer engines (AEO: ChatGPT, Perplexity, Google AI Overviews, Copilot)
+
+- **Answer first.** The "In short" box answers the title's question in 2
+  to 3 plain sentences that can be quoted on their own.
+- **Self-contained sections.** Each H2 answers one question, with the fact
+  and its official source in the same paragraph.
+- **Cite official sources inline** (canada.ca, CDC, WHO, studies). AI
+  answers favour pages that cite authorities.
+- **Structured data**: BlogPosting, FAQPage and BreadcrumbList on every
+  post (the builder adds them).
+- **Get crawled fast.** IndexNow pings Bing on every publish
+  (`.github/workflows/blog-build.yml`). `llms.txt` lists every page with a
+  one-line summary. `robots.txt` allows all crawlers, including GPTBot,
+  ClaudeBot and PerplexityBot.
+- **Be the accurate one.** Several ranking pages still say the test is
+  30 minutes or name the Queen. Dated, sourced facts are our edge.
+
+## What the data says (30 Nov 2026)
+
+### Canada: biggest clusters
+
+| Cluster | Top phrases (both engines unless noted) | Results page | Plan |
+|---|---|---|---|
+| Interview | canadian citizenship interview questions (top phrase overall); interview with officer | IRCC + CitizenPass + CIC News | Topic 1 |
+| After the ceremony | after canadian citizenship ceremony; passport after ceremony | IRCC + small sites | Topic 2 |
+| Oath | oath of citizenship canada (pdf, text, english and french) | IRCC, Wikipedia, laws site | Topic 3 |
+| Audio | canadian citizenship test audio; discover canada audio | Few good pages | Topic 4, strong app fit |
+| Over 55 | canadian citizenship requirements over 55; after age 55 | IRCC + immigration lawyers | Topic 5 |
+| Ceremony | in person citizenship ceremony canada; ceremony dates; online ceremony | IRCC + CitizenPass | Published |
+| Discover Canada | discover canada study guide (pdf, audio, 2026) | IRCC + PDF mirrors | Published (retitled) |
+| Practice / questions | canadian citizenship test practice (2026); questions | CitizenPass, citizentest.ca, CIC News | Pillar: /en/practice-test/ |
+| Hard / fail | is the canadian citizenship test hard; what happens if you fail | Mixed; low volume | Published (fail); topic 7 |
+
+Main competitor: **citizenpass.ca** ranks for most of these with one post
+per exact phrase (slug = phrase). Our edge: correct 2026 facts, every claim
+sourced, French, and the app.
+
+### WalkFirst: biggest clusters
+
+| Cluster | Top phrases | Results page | Plan |
+|---|---|---|---|
+| Walking for weight loss | walking for weight loss (plan, calculator, how much) | Very hard: Cleveland Clinic, WW, AARP | Topic 3, narrow angle |
+| Walking after eating | walking after eating benefits / blood sugar / weight loss | Hard: Cleveland Clinic, UCLA, Healthline | Published; topic 7 adds weight loss |
+| Steps a day | steps a day to lose weight; by age; calculator | Hard | Topics 4, 6 |
+| Phone addiction | phone addiction symptoms / help / in teens | Medium: Hopkins + many small sites | Topic 5 |
+| App blockers | app blocker iphone; do app blockers work; free | Winnable: vendor blogs | Topics 1, 2: closest to a download |
+| Screen time | screen time before bed; do screen time limits work | Medium | Topic 8 |
+| Exercise | is walking good exercise (5x "does walking count as exercise") | Hard: MD Anderson, Time | Published (retitled) |
