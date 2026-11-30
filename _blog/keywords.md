@@ -72,9 +72,9 @@ position once pages are live, and it decides what we rewrite.
 | Cluster | Top phrases (both engines unless noted) | Results page | Plan |
 |---|---|---|---|
 | Interview | canadian citizenship interview questions (top phrase overall); interview with officer | IRCC + CitizenPass + CIC News | Topic 1 |
-| After the ceremony | after canadian citizenship ceremony; passport after ceremony | IRCC + small sites | Topic 2 |
+| After the ceremony | after canadian citizenship ceremony; passport after ceremony | IRCC, CitizenPass, CIC News, lawyers (medium) | Topic 2 |
 | Oath | oath of citizenship canada (pdf, text, english and french) | IRCC, Wikipedia, laws site | Topic 3 |
-| Audio | canadian citizenship test audio; discover canada audio | Few good pages | Topic 4, strong app fit |
+| Audio | canadian citizenship test audio; discover canada audio | IRCC audio page + Audible listings only (winnable) | Topic 4, strong app fit |
 | Over 55 | canadian citizenship requirements over 55; after age 55 | IRCC + immigration lawyers | Topic 5 |
 | Ceremony | in person citizenship ceremony canada; ceremony dates; online ceremony | IRCC + CitizenPass | Published |
 | Discover Canada | discover canada study guide (pdf, audio, 2026) | IRCC + PDF mirrors | Published (retitled) |
@@ -93,6 +93,6 @@ sourced, French, and the app.
 | Walking after eating | walking after eating benefits / blood sugar / weight loss | Hard: Cleveland Clinic, UCLA, Healthline | Published; topic 7 adds weight loss |
 | Steps a day | steps a day to lose weight; by age; calculator | Hard | Topics 4, 6 |
 | Phone addiction | phone addiction symptoms / help / in teens | Medium: Hopkins + many small sites | Topic 5 |
-| App blockers | app blocker iphone; do app blockers work; free | Winnable: vendor blogs | Topics 1, 2: closest to a download |
+| App blockers | do app blockers work; app blocker iphone; free | "do app blockers work": vendor blogs (winnable); "app blocker iphone": App Store, Norton, Aura (medium) | Topics 1, 2: closest to a download |
 | Screen time | screen time before bed; do screen time limits work | Medium | Topic 8 |
 | Exercise | is walking good exercise (5x "does walking count as exercise") | Hard: MD Anderson, Time | Published (retitled) |

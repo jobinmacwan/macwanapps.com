@@ -22,7 +22,7 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
    - Questions: is there an interview for canadian citizenship · how to prepare for the canadian citizenship interview · what happens after the interview · how long is the interview
 2. `after-citizenship-ceremony-canada` · Citizenship process
    - Primary: **after the citizenship ceremony canada** (what happens next)
-   - Secondary: passport after citizenship ceremony; citizenship certificate / e-certificate; SIN, voting
+   - Secondary: passport after citizenship ceremony (IRCC: apply once you have the certificate; it isn't a travel document); citizenship certificate / e-certificate; SIN, voting
    - Questions: what happens after the canadian citizenship ceremony · can I apply for a passport right after · can I travel after the ceremony
 3. `oath-of-citizenship-canada` · Citizenship process
    - Primary: **oath of citizenship canada** (full text in English and French)
@@ -70,14 +70,15 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
 
 Published: `walking-after-eating-blood-sugar`, `does-walking-count-as-exercise`, `walking-plan-for-beginners`, plus 11 older posts in `/blog/`.
 
-1. `app-blocker-iphone` · Screen time
+1. `do-app-blockers-work` · Screen time
+   - Primary: **do app blockers work**
+   - Secondary: do screen time limits work; why blockers get bypassed; friction
+   - Page one is mostly vendor blogs plus one university study: winnable, and close to a download.
+2. `app-blocker-iphone` · Screen time
    - Primary: **app blocker iphone** (best app blocker for iPhone, honestly compared)
    - Secondary: block app on iphone; free app blocker; does iphone have an app blocker; Screen Time vs third-party
    - Questions: is there an app blocker for iphone · can you block an app on iphone · how to block app usage on iphone
-   - Closest search to a download; competition is mostly small vendor blogs.
-2. `do-app-blockers-work` · Screen time
-   - Primary: **do app blockers work**
-   - Secondary: do screen time limits work; why blockers get bypassed; friction
+   - Page one: App Store, Norton, Aura and vendor blogs (medium).
 3. `walking-for-weight-loss` · Weight loss
    - Primary: **walking for weight loss**
    - Secondary: walking for weight loss plan; how much walking for weight loss; how often; walking for weight loss women
