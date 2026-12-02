@@ -235,9 +235,21 @@
   <!-- blog:canada:start -->
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/after-citizenship-ceremony-canada/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-interview-questions/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-ceremony/</loc>
