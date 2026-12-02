@@ -1,0 +1,53 @@
+# Macwan Apps
+
+> Macwan Apps is an independent iOS studio run by Jobin Macwan. It makes study apps for citizenship tests (Canada, Australia, the United States and New Zealand), WalkFirst (an app blocker that unlocks apps once you walk) and Rockiva (a rock and gemstone identifier). None of the citizenship apps is affiliated with any government. Every citizenship fact on this site links to its official government source.
+
+## Canadian citizenship test
+
+- [Canadian Citizenship Test Ace](https://macwanapps.com/apps/canada-citizenship/en/): iOS study app for the Canadian citizenship test, with 800+ practice questions checked against Discover Canada, lessons in English and French, province question sets and 20-question mock exams.
+- [The Canadian citizenship test in 2026](https://macwanapps.com/apps/canada-citizenship/en/test-guide/): how the test works: 20 questions, 45 minutes, 15 correct to pass, 3 tries within 30 days, online rules, results and next steps, from IRCC's pages.
+- [Free Canadian citizenship practice test](https://macwanapps.com/apps/canada-citizenship/en/practice-test/): 20 questions from Discover Canada, scored like the real test, every answer explained. No sign-up.
+- [Test citoyenneté Canada Ace (français)](https://macwanapps.com/apps/canada-citizenship/fr/): the same app and guides in Canadian French.
+
+## Canadian citizenship blog
+
+<!-- blog:canada:llms:start -->
+- [Canadian citizenship ceremony: how long it takes, what to bring and what to wear](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-ceremony/): The citizenship ceremony lasts a few hours. The documents to bring, what to wear, virtual vs in person, and what happens on the day, from IRCC.
+- [What happens if you fail the Canadian citizenship test?](https://macwanapps.com/apps/canada-citizenship/en/blog/fail-canadian-citizenship-test/): Failing once doesn't end your application. You get 3 chances in 30 days, then a hearing. What the hearing involves and how to pass next time.
+- [Discover Canada study guide: a 4-week plan to pass the citizenship test](https://macwanapps.com/apps/canada-citizenship/en/blog/discover-canada-study-plan/): How to use the Discover Canada study guide (free PDF, audio or book) to pass the citizenship test: a 4-week plan, chapter by chapter.
+<!-- blog:canada:llms:end -->
+
+## WalkFirst
+
+- [WalkFirst](https://macwanapps.com/apps/walkfirst/): an iPhone app blocker that makes you earn screen time. Distracting apps stay locked until you reach part or all of your daily step goal. Steps come from Apple Health; everything stays on the device.
+
+## WalkFirst blog
+
+<!-- blog:walkfirst:llms:start -->
+- [A 4-week walking plan for beginners: from 10 minutes to 150 a week](https://macwanapps.com/apps/walkfirst/blog/walking-plan-for-beginners/): Start with 10 minutes a day and build to the 150 minutes a week health guidelines recommend. A simple 4-week walking plan, with pace and habit tips.
+- [Walking after eating: does a 10-minute walk lower blood sugar?](https://macwanapps.com/apps/walkfirst/blog/walking-after-eating-blood-sugar/): A short walk after meals blunts the blood sugar spike. What the studies found, why timing matters, and how to make a 10-minute walk after dinner a habit.
+- [Is walking good exercise? How much walking you need each week](https://macwanapps.com/apps/walkfirst/blog/does-walking-count-as-exercise/): Yes, walking is good exercise: brisk walking counts as moderate activity. How fast "brisk" is, the 150 minutes a week adults need, and whether short walks add up.
+- [How to block Instagram on iPhone — every method, honestly ranked](https://macwanapps.com/blog/block-instagram-iphone/): Screen Time limits, Downtime, deleting the app, and third-party blockers — every way to block Instagram on iPhone, ranked by how hard it is to bypass.
+- [Friction is the only habit hack that ever worked for me](https://macwanapps.com/blog/friction-habit-hack/): Motivation fades and discipline runs out. Redesigning the friction around your habits — making bad ones harder and good ones easier — is what actually lasts.
+- [A morning routine you'll actually keep has only three pieces](https://macwanapps.com/blog/morning-routine-you-will-keep/): Forget the 5am club and the 12-step rituals. A durable morning routine has three pieces: water, light, and movement — in any order, at any hour.
+- [Checking your phone in bed is ruining your morning — here's the fix](https://macwanapps.com/blog/phone-in-bed-morning/): Why the first ten minutes of phone use set your whole day's attention pattern, and a three-tier fix from gentle to bulletproof.
+- [How many steps a day do you really need? It depends on your goal](https://macwanapps.com/blog/steps-per-day-by-goal/): Longevity, weight, mood, or just getting started — the right daily step goal is different for each. Here are the honest numbers per goal.
+- [Doomscrolling: why your brain can't stop — and the fix that isn't willpower](https://macwanapps.com/blog/stop-doomscrolling/): Doomscrolling isn't a discipline problem — it's a design problem. Here's the psychology behind the loop and the friction-based fix that actually works.
+- [A realistic healthy daily schedule for people with desk jobs](https://macwanapps.com/blog/healthy-daily-schedule-desk-job/): No 5am club, no two-hour routines — a sustainable daily structure for desk workers built around movement, light, and a phone that knows its place.
+- [How much screen time is too much? An honest answer](https://macwanapps.com/blog/how-much-screen-time-is-too-much/): There's no magic number of hours. Here's the honest way to judge your screen time — three questions that matter more than any average.
+- [What 30 minutes of walking a day actually changes](https://macwanapps.com/blog/walking-30-minutes-a-day/): The realistic benefits of a daily 30-minute walk — mood, sleep, blood pressure, creativity — from someone who builds walking software for a living.
+- [Is 10,000 steps a myth? What the science actually says](https://macwanapps.com/blog/10000-steps-myth/): 10,000 steps started as pedometer marketing, not medicine. Here's what step-count research really shows, and how to pick a goal that fits you.
+- [Introducing WalkFirst: your steps are the key to your apps](https://macwanapps.com/blog/introducing-walkfirst/): Why I built an app that blocks distracting apps until you've walked enough — and how Apple's Screen Time framework makes it possible fully on-device.
+<!-- blog:walkfirst:llms:end -->
+
+## Other apps
+
+- [Australian Citizenship Test](https://macwanapps.com/apps/australia-citizenship/): iOS study app for the Australian citizenship test, checked against Our Common Bond.
+- [US Citizenship Test](https://macwanapps.com/apps/us-citizenship/): iOS study app for the U.S. naturalization civics test (2025 and 2008 versions).
+- [NZ Citizenship Test](https://macwanapps.com/apps/new-zealand-citizenship/): what's known so far about New Zealand's planned citizenship test, and the study app in development.
+- [Rockiva](https://macwanapps.com/apps/rockiva/): identify rocks, crystals and gemstones with your iPhone camera.
+
+## About
+
+- [Jobin Macwan](https://macwanapps.com/profile/): founder and developer.
+- [Support](https://macwanapps.com/support/): help and contact (support@macwanapps.com).

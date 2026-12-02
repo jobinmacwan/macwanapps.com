@@ -1,0 +1,69 @@
+name: Build blogs and notify IndexNow
+
+# Blog drafts (pull requests) contain only their sources: the post in
+# _blog/posts/<app>/, its cover in images/blog/ and the topics.md checkbox.
+# After a merge, this job runs _blog/build.py on main, which regenerates the
+# post pages, blog pages, RSS feeds, sitemap entries, llms.txt and the
+# landing-page "From the blog" blocks, commits them, and tells IndexNow
+# (Bing, which ChatGPT search and Copilot use) about the new pages.
+# Because generated files never live in a draft, drafts never conflict with
+# each other, so they can be merged in any order.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_blog/**'
+      - 'images/blog/**'
+      - 'apps/canada-citizenship/en/index.html'
+      - 'apps/walkfirst/index.html'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: blog-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the blogs
+        run: python3 _blog/build.py
+      - name: Commit generated pages
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A apps/ sitemap.xml llms.txt
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Nothing to rebuild."
+          else
+            git commit -m "build: regenerate blog pages"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ask GitHub Pages to deploy
+        # A push made with GITHUB_TOKEN may not start a Pages build by itself.
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request not needed or not supported; the push deploys."
+      - name: Tell IndexNow about the blog pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          KEY: 49fdbea87c2a7455202c18bc27133e43
+          HOST: macwanapps.com
+        run: |
+          sleep 120
+          files=$(git diff --name-only HEAD~1 HEAD)
+          bash _blog/indexnow.sh $files

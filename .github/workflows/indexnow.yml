@@ -1,0 +1,36 @@
+name: IndexNow — tell Bing about changed pages
+
+# On a push to main that changes pages directly (landing pages, guides,
+# practice tests...), send their URLs to IndexNow so Bing (which ChatGPT
+# search and Copilot use) recrawls them within hours instead of weeks.
+# Blog pages are sent by blog-build.yml after it generates them.
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'llms.txt']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Send changed URLs to IndexNow
+        env:
+          KEY: 49fdbea87c2a7455202c18bc27133e43
+          HOST: macwanapps.com
+        run: |
+          if git rev-parse HEAD~1 >/dev/null 2>&1; then
+            files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD)
+          else
+            files=$(git ls-files)
+          fi
+          bash _blog/indexnow.sh $files

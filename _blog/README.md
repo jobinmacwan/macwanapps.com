@@ -13,15 +13,22 @@ them). The WalkFirst blog page lists them alongside the new ones.
 
 ## Add a post
 
-1. Write `_blog/posts/<app>/<slug>.html`. Front matter and format are
+1. Pick the topic and run its keyword brief:
+   `python3 _blog/keywords.py --brief "<primary keyword>" --gl ca` (or `us`).
+   Follow the placement rules in `_blog/keywords.md`.
+2. Write `_blog/posts/<app>/<slug>.html`. Front matter and format are
    described at the top of `build.py`; copy an existing post. `category`
    is required.
-2. `node _blog/covers.js` makes the 1200x630 cover for any post without one.
-3. `python3 _blog/build.py` regenerates the post pages, the blog page, the
-   RSS feed, the sitemap entries and the "From the blog" block on the landing
-   page.
-4. Preview: `python3 -m http.server 8000`, then open the blog page.
-5. Open a pull request. **Merging it publishes the post.** Nothing goes live
+3. `node _blog/covers.js` makes the 1200x630 cover for any post without one.
+4. `python3 _blog/build.py` regenerates the post pages, the blog page, the
+   RSS feed, the sitemap entries, `llms.txt` and the "From the blog" block
+   on the landing page. Use it to preview: `python3 -m http.server 8000`.
+5. **Commit only the sources:** the post file and its cover. Discard the
+   generated changes (`git checkout -- apps sitemap.xml llms.txt`). After a
+   merge, `.github/workflows/blog-build.yml` rebuilds and commits the
+   generated pages on main and pings IndexNow. That way drafts never
+   conflict with each other and can be merged in any order.
+6. Open a pull request. **Merging it publishes the post.** Nothing goes live
    without Jobin's approval.
 
 Never edit the generated `index.html` / `feed.xml` files under the blog
@@ -31,8 +38,11 @@ folders by hand; edit the source and rebuild.
 
 - **Answer first.** The `post-tldr` "In short" box answers the title's
   question in 2 to 3 sentences. Search engines and AI answers quote it.
-- **Title like a search.** `seo_title` 60 characters or fewer, worded the way
-  people type the question. `description` about 140 to 155 characters.
+- **Title like a search.** The primary keyword from the brief, exactly as
+  people type it, goes in the slug, `seo_title` (60 characters or fewer,
+  keyword first), the `title` (H1), the first sentence of "In short" and
+  the `description` (about 140 to 155 characters). Secondary keywords and
+  questions go in H2s and FAQs. Full rules: `_blog/keywords.md`.
 - **800 to 1,200 words**, question-style `<h2>`s, a "Sources" list and 3 to 5
   FAQs at the end.
 - **Every fact links to its source.** Canada: canada.ca (IRCC, Discover
@@ -59,10 +69,10 @@ pull request for approval:
 - Canada: Monday, Wednesday, Friday
 - WalkFirst: Tuesday, Thursday, Saturday
 
-Topics come from `_blog/topics.md`, ordered by search demand (method and
-clusters in `_blog/keywords.md`; refresh with `python3 _blog/keywords.py
-<app>`). The writer takes the first unchecked topic, checks it off in the
-same pull request, and skips anything already covered.
+Topics come from `_blog/topics.md`, ordered by search demand and
+winnability (method and data in `_blog/keywords.md`; refresh with
+`python3 _blog/keywords.py <app>`). The writer takes the first topic whose
+slug has no post and no open pull request, and doesn't edit `topics.md`.
 
 ## Categories and pillar pages
 
