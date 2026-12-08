@@ -46,8 +46,13 @@ folders by hand; edit the source and rebuild.
 - **800 to 1,200 words**, question-style `<h2>`s, a "Sources" list and 3 to 5
   FAQs at the end.
 - **Every fact links to its source.** Canada: canada.ca (IRCC, Discover
-  Canada) only. WalkFirst: CDC, WHO, peer-reviewed studies (PubMed).
+  Canada) only. WalkFirst: CDC, WHO, peer-reviewed studies (PubMed), and for
+  iPhone features (Screen Time, its limits, Downtime, Focus) Apple's own
+  pages on support.apple.com, using the current iOS names and menu paths.
   No invented statistics. If a fact can't be verified, leave it out.
+- **If a topic can't be sourced, take the next one.** Don't stop the run:
+  draft the next topic in `topics.md` and say in the pull request which
+  topic was skipped and why.
 - **Never imply the app or blog is official.** The Canada app is independent
   of the Government of Canada and IRCC.
 - **Health posts are general information, not medical advice.** Say when to

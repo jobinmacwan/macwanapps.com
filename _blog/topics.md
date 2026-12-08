@@ -66,7 +66,7 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
 15. `canadian-symbols-citizenship-test` · Discover Canada
     - Primary: **canadian symbols** (citizenship test)
 
-## WalkFirst · Google gl=us (paused until Jobin restarts the WalkFirst schedule)
+## WalkFirst · Google gl=us
 
 Published: `walking-after-eating-blood-sugar`, `does-walking-count-as-exercise`, `walking-plan-for-beginners`, plus 11 older posts in `/blog/`.
 
