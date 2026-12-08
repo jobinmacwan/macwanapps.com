@@ -27,6 +27,7 @@
 ## WalkFirst blog
 
 <!-- blog:walkfirst:llms:start -->
+- [Do app blockers work? What the research says, and why most get bypassed](https://macwanapps.com/apps/walkfirst/blog/do-app-blockers-work/): Do app blockers work? Studies say yes, when the block is hard to undo. Why Screen Time limits get bypassed, and how to pick a blocker that sticks.
 - [A 4-week walking plan for beginners: from 10 minutes to 150 a week](https://macwanapps.com/apps/walkfirst/blog/walking-plan-for-beginners/): Start with 10 minutes a day and build to the 150 minutes a week health guidelines recommend. A simple 4-week walking plan, with pace and habit tips.
 - [Walking after eating: does a 10-minute walk lower blood sugar?](https://macwanapps.com/apps/walkfirst/blog/walking-after-eating-blood-sugar/): A short walk after meals blunts the blood sugar spike. What the studies found, why timing matters, and how to make a 10-minute walk after dinner a habit.
 - [Is walking good exercise? How much walking you need each week](https://macwanapps.com/apps/walkfirst/blog/does-walking-count-as-exercise/): Yes, walking is good exercise: brisk walking counts as moderate activity. How fast "brisk" is, the 150 minutes a week adults need, and whether short walks add up.
