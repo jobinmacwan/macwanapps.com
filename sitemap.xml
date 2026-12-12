@@ -235,9 +235,21 @@
   <!-- blog:canada:start -->
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-timeline/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-over-55/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-test-audio/</loc>
@@ -285,9 +297,21 @@
   <!-- blog:walkfirst:start -->
   <url>
     <loc>https://macwanapps.com/apps/walkfirst/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/walkfirst/blog/walking-for-weight-loss/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/walkfirst/blog/app-blocker-iphone/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://macwanapps.com/apps/walkfirst/blog/do-app-blockers-work/</loc>

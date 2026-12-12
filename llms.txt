@@ -12,6 +12,8 @@
 ## Canadian citizenship blog
 
 <!-- blog:canada:llms:start -->
+- [Canadian citizenship timeline: every step from application to oath, and how long each takes](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-timeline/): Canadian citizenship timeline: AOR, test invitation 1 to 3 months later, a 30-day test window, then the ceremony. What IRCC says about each wait.
+- [Canadian citizenship requirements over 55: no test, no language proof, and what still applies](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-over-55/): Canadian citizenship requirements over 55: no citizenship test and no language proof if you're 55 or older when you sign. What you still need, from IRCC.
 - [Canadian citizenship test audio: how to study Discover Canada by listening](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-test-audio/): Canadian citizenship test audio: IRCC's free Discover Canada recording (2 h 53 min, MP3), how to download it by chapter, and what's out of date.
 - [Oath of citizenship Canada: the full text in English and French, and what it means](https://macwanapps.com/apps/canada-citizenship/en/blog/oath-of-citizenship-canada/): Oath of citizenship Canada: the current text in English and French, swearing vs affirming, who takes it, and how the words changed in 2021. From IRCC.
 - [After the citizenship ceremony Canada: your certificate, passport, SIN and what to do next](https://macwanapps.com/apps/canada-citizenship/en/blog/after-citizenship-ceremony-canada/): After the citizenship ceremony Canada: when your certificate arrives, why you wait for a passport before travelling, and updating your SIN. From IRCC.
@@ -28,6 +30,8 @@
 ## WalkFirst blog
 
 <!-- blog:walkfirst:llms:start -->
+- [Walking for weight loss: how much you need, and a plan that builds to it](https://macwanapps.com/apps/walkfirst/blog/walking-for-weight-loss/): Walking for weight loss works best with small diet changes. How many minutes a week you need, how many calories walking burns, and a 6-week plan.
+- [App blocker iPhone guide: Screen Time vs third-party blockers, honestly compared](https://macwanapps.com/apps/walkfirst/blog/app-blocker-iphone/): App blocker iPhone options compared: Screen Time (new in iOS 27), locked apps and third-party blockers. How each works and which is hardest to undo.
 - [Do app blockers work? What the research says, and why most get bypassed](https://macwanapps.com/apps/walkfirst/blog/do-app-blockers-work/): Do app blockers work? Studies say yes, when the block is hard to undo. Why Screen Time limits get bypassed, and how to pick a blocker that sticks.
 - [A 4-week walking plan for beginners: from 10 minutes to 150 a week](https://macwanapps.com/apps/walkfirst/blog/walking-plan-for-beginners/): Start with 10 minutes a day and build to the 150 minutes a week health guidelines recommend. A simple 4-week walking plan, with pace and habit tips.
 - [Walking after eating: does a 10-minute walk lower blood sugar?](https://macwanapps.com/apps/walkfirst/blog/walking-after-eating-blood-sugar/): A short walk after meals blunts the blood sugar spike. What the studies found, why timing matters, and how to make a 10-minute walk after dinner a habit.
