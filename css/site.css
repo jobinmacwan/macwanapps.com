@@ -2987,8 +2987,13 @@ html.noanim .deco-rings::before, html.noanim .float-chip { animation: none; }
 .theme-canada-citizenship .deco-rings::after { border-color: rgba(184, 32, 45, 0.10); }
 .theme-canada-citizenship .float-chip { box-shadow: 0 8px 28px rgba(184, 32, 45, 0.16); }
 /* The first chip rides on the status bar, so its float never covers the
-   greeting just below it (28 Oct 2026). */
-.theme-canada-citizenship .chip-1 { top: 0; }
+   greeting just below it (Canada 28 Oct 2026; Australia and US 15 Dec 2026). */
+.theme-canada-citizenship .chip-1,
+.theme-cz .chip-1 { top: 0; }
+/* The US chip is the widest; further out so it stops short of the Dynamic Island. */
+@media (min-width: 901px) {
+  .theme-cz-us .chip-1 { left: -118px; }
+}
 .hero-mascot {
   position: absolute;
   right: -86px;
