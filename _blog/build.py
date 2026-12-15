@@ -28,6 +28,7 @@ Post source format (_blog/posts/<app>/<slug>.html):
     date: 2026-11-24
     updated: 2026-11-24
     cover_line: Short text for the cover card (optional; defaults to title)
+    cover_alt: Describes the cover photo for screen readers (optional; defaults to title)
     related: other-slug, another-slug
     ---
     <div class="post-tldr"><p><strong>In short:</strong> ...</p></div>
@@ -202,6 +203,7 @@ def parse_post(app, path):
         "category": meta["category"],
         "date": date.fromisoformat(meta["date"]),
         "updated": date.fromisoformat(meta.get("updated", meta["date"])),
+        "cover_alt": meta.get("cover_alt", meta["title"]),
         "related": [s.strip() for s in meta.get("related", "").split(",") if s.strip()],
         "body": body.strip(),
         "faq": faq,
@@ -386,7 +388,7 @@ def render_post(app, cfg, post, posts, parts):
 </header>
 
 <figure class="post-cover-figure is-card">
-  <img src="{post['image']}" alt="{esc(post['title'])}" width="1200" height="630" fetchpriority="high">
+  <img src="{post['image']}" alt="{esc(post['cover_alt'])}" width="1200" height="630" fetchpriority="high">
 </figure>
 
 <div class="prose-section">
