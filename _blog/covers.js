@@ -16,7 +16,7 @@ const FORCE = process.argv.includes('--force');
 
 const THEMES = {
   canada: {
-    brand: 'Canadian Citizenship Test Ace · Blog',
+    brand: 'Canadian Citizenship - 2027 · Blog',
     accent: '#b8202d',
     bg: 'linear-gradient(160deg, #fbe9e7 0%, #fdf6f4 55%, #ffffff 100%)',
     art: 'images/canada-citizenship-beaver-reading.png',

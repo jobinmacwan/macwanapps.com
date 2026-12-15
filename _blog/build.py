@@ -53,7 +53,7 @@ PUBLISHER = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Macwan App
 
 APPS = {
     "canada": {
-        "name": "Canadian Citizenship Test Ace",
+        "name": "Canadian Citizenship - 2027",
         "landing": "apps/canada-citizenship/en/index.html",
         "landing_url": "/apps/canada-citizenship/en/",
         "blog_dir": "apps/canada-citizenship/en/blog",
@@ -63,11 +63,11 @@ APPS = {
         # pt/ct are App Store Connect campaign tokens: downloads from the blog show up as "web-en-blog".
         "store_url": "https://apps.apple.com/ca/app/id6806622124?pt=128156141&ct=web-en-blog&mt=8",
         "blog_title": "Canadian Citizenship Blog",
-        "short_name": "Test Ace",
+        "short_name": "Canadian Citizenship - 2027",
         "hub_title": "Canadian Citizenship Blog: Test, Ceremony and Study Tips",
         "hub_h1": "The Canadian citizenship blog",
         "hub_subtitle": "Test tips, help with <em>Discover Canada</em>, the interview, the ceremony and "
-                        "the oath, and life as a new Canadian, from the maker of Canadian Citizenship Test Ace.",
+                        "the oath, and life as a new Canadian, from the maker of Canadian Citizenship - 2027.",
         "hub_note": "Every fact links to its official source on canada.ca. This is an independent blog, "
                     "not affiliated with the Government of Canada or IRCC.",
         "hub_description": "The Canadian citizenship blog: test tips, Discover Canada study help, the "
@@ -88,10 +88,10 @@ APPS = {
             ("/apps/canada-citizenship/fr/", "Français", ' hreflang="fr-CA" lang="fr"'),
         ],
         "nav_cta": ("https://apps.apple.com/ca/app/id6806622124?pt=128156141&ct=web-en-blog-nav&mt=8", "Get the app"),
-        "cta_title": "Practise for the real test with Canadian Citizenship Test Ace",
+        "cta_title": "Practise for the real test with Canadian Citizenship - 2027",
         "cta_text": "800+ questions checked against <em>Discover Canada</em>, lessons you can read or "
                     "listen to in English or French, and 20-question mock exams with the real pass mark.",
-        "mid_cta": "Want to check where you stand? <strong>Canadian Citizenship Test Ace</strong> has "
+        "mid_cta": "Want to check where you stand? <strong>Canadian Citizenship - 2027</strong> has "
                    "20-question mock exams with the real pass mark and a question set for every "
                    "province and territory.",
         "legacy": {},

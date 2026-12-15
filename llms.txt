@@ -4,10 +4,10 @@
 
 ## Canadian citizenship test
 
-- [Canadian Citizenship Test Ace](https://macwanapps.com/apps/canada-citizenship/en/): iOS study app for the Canadian citizenship test, with 800+ practice questions checked against Discover Canada, lessons in English and French, province question sets and 20-question mock exams.
+- [Canadian Citizenship - 2027](https://macwanapps.com/apps/canada-citizenship/en/): iOS study app for the Canadian citizenship test, with 800+ practice questions checked against Discover Canada, lessons in English and French, province question sets and 20-question mock exams.
 - [The Canadian citizenship test in 2026](https://macwanapps.com/apps/canada-citizenship/en/test-guide/): how the test works: 20 questions, 45 minutes, 15 correct to pass, 3 tries within 30 days, online rules, results and next steps, from IRCC's pages.
 - [Free Canadian citizenship practice test](https://macwanapps.com/apps/canada-citizenship/en/practice-test/): 20 questions from Discover Canada, scored like the real test, every answer explained. No sign-up.
-- [Test citoyenneté Canada Ace (français)](https://macwanapps.com/apps/canada-citizenship/fr/): the same app and guides in Canadian French.
+- [Test de citoyenneté - 2027 (français)](https://macwanapps.com/apps/canada-citizenship/fr/): the same app and guides in Canadian French.
 
 ## Canadian citizenship blog
 

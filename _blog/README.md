@@ -5,7 +5,7 @@ because the name starts with an underscore.
 
 | App | Blog page | Post sources |
 |---|---|---|
-| Canadian Citizenship Test Ace | `/apps/canada-citizenship/en/blog/` | `_blog/posts/canada/` |
+| Canadian Citizenship - 2027 | `/apps/canada-citizenship/en/blog/` | `_blog/posts/canada/` |
 | WalkFirst | `/apps/walkfirst/blog/` | `_blog/posts/walkfirst/` |
 
 WalkFirst's older posts stay at `/blog/<slug>/` (their URLs rank; don't move

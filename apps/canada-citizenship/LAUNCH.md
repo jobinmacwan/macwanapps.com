@@ -1,4 +1,10 @@
-# Canadian Citizenship Test Ace — launch-day switch
+# Canadian Citizenship - 2027 — launch-day switch
+
+**Renamed 15 Dec 2026.** Since 1.0.3 (live 11 Dec) the app is "Canadian
+Citizenship - 2027" in every English store and "Test de citoyenneté - 2027"
+in French. The pages, both OG cards (eyebrow line) and the nine blog covers
+were brought up to date that day. Before that it was "Canadian Citizenship
+Test Ace" / "Test citoyenneté Canada Ace" (18 Nov to 11 Dec).
 
 **DONE 24 Nov 2026.** The app went live on 18 Nov; all five steps below were
 applied, plus the press page now says "live".

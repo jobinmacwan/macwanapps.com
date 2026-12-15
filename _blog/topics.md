@@ -12,7 +12,7 @@ sentence, meta description) · secondary keywords and questions (H2s, FAQ).
 Before writing, the writer re-runs `python3 _blog/keywords.py --brief
 "<primary keyword>" --gl <ca|us>` and folds in anything new.
 
-## Canada (Canadian Citizenship Test Ace) · Google gl=ca
+## Canada (Canadian Citizenship - 2027) · Google gl=ca
 
 Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `discover-canada-study-plan`.
 
@@ -32,7 +32,7 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
    - Primary: **canadian citizenship test audio** (study Discover Canada by listening)
    - Secondary: discover canada audio; discover canada study guide audio; audio book; study on the commute
    - Questions: is there an audio version of discover canada · can I study for the citizenship test by listening
-   - Strong app fit: Test Ace narrates every lesson in English and French.
+   - Strong app fit: the app narrates every lesson in English and French.
 5. `canadian-citizenship-over-55` · Citizenship process
    - Primary: **canadian citizenship requirements over 55**
    - Secondary: canadian citizenship after age 55; application over 55; test and language exemption at 55
