@@ -33,6 +33,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Build the newest main, not the commit that started this run.
+          # When drafts are merged seconds apart, main has already moved on
+          # by the time an older run pushes, and that push was rejected.
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -47,11 +51,27 @@ jobs:
           git add -A apps/ sitemap.xml llms.txt
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Nothing to rebuild."
-          else
-            git commit -m "build: regenerate blog pages"
-            git push origin HEAD:main
-            echo "changed=true" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          git commit -m "build: regenerate blog pages"
+          # If another merge lands while this run builds, start again from
+          # the new main and rebuild, so the push is always a fast-forward.
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            echo "main moved on; rebuilding on the newest main (try $attempt)."
+            sleep $((attempt * 5))
+            git fetch origin main
+            git reset --hard origin/main
+            python3 _blog/build.py
+            git add -A apps/ sitemap.xml llms.txt
+            if git diff --cached --quiet; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Already built by another run."; exit 0
+            fi
+            git commit -m "build: regenerate blog pages"
+          done
+          echo "Could not push after 5 tries."; exit 1
       - name: Ask GitHub Pages to deploy
         # A push made with GITHUB_TOKEN may not start a Pages build by itself.
         if: steps.commit.outputs.changed == 'true'
