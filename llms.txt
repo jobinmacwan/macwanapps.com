@@ -31,6 +31,7 @@
 ## WalkFirst blog
 
 <!-- blog:walkfirst:llms:start -->
+- [Steps a day by age: a chart for children, teens, adults and over-60s](https://macwanapps.com/apps/walkfirst/blog/steps-a-day-by-age/): Steps a day by age: about 8,000 to 10,000 for adults under 60 and 6,000 to 8,000 for over-60s, plus figures for children and teens, in one chart.
 - [Phone addiction symptoms: 6 signs your phone use has become a problem](https://macwanapps.com/apps/walkfirst/blog/phone-addiction-symptoms/): Phone addiction symptoms include losing track of time, feeling restless without your phone and failing to cut back. The 6 signs researchers measure.
 - [Walking for weight loss: how much you need, and a plan that builds to it](https://macwanapps.com/apps/walkfirst/blog/walking-for-weight-loss/): Walking for weight loss works best with small diet changes. How many minutes a week you need, how many calories walking burns, and a 6-week plan.
 - [App blocker iPhone guide: Screen Time vs third-party blockers, honestly compared](https://macwanapps.com/apps/walkfirst/blog/app-blocker-iphone/): App blocker iPhone options compared: Screen Time (new in iOS 27), locked apps and third-party blockers. How each works and which is hardest to undo.
