@@ -68,34 +68,55 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
 
 ## WalkFirst · Google gl=us
 
-Published: `walking-after-eating-blood-sugar`, `does-walking-count-as-exercise`, `walking-plan-for-beginners`, plus 11 older posts in `/blog/`.
+Published: `walking-after-eating-blood-sugar`, `does-walking-count-as-exercise`, `walking-plan-for-beginners`, `do-app-blockers-work`, `app-blocker-iphone`, `walking-for-weight-loss`, `phone-addiction-symptoms`, `steps-a-day-by-age`, `walking-after-eating-weight-loss`, `screen-time-before-bed`, plus 11 older posts in `/blog/`.
 
-1. `do-app-blockers-work` · Screen time
-   - Primary: **do app blockers work**
-   - Secondary: do screen time limits work; why blockers get bypassed; friction
-   - Page one is mostly vendor blogs plus one university study: winnable, and close to a download.
-2. `app-blocker-iphone` · Screen time
-   - Primary: **app blocker iphone** (best app blocker for iPhone, honestly compared)
-   - Secondary: block app on iphone; free app blocker; does iphone have an app blocker; Screen Time vs third-party
-   - Questions: is there an app blocker for iphone · can you block an app on iphone · how to block app usage on iphone
-   - Page one: App Store, Norton, Aura and vendor blogs (medium).
-3. `walking-for-weight-loss` · Weight loss
-   - Primary: **walking for weight loss**
-   - Secondary: walking for weight loss plan; how much walking for weight loss; how often; walking for weight loss women
-   - Questions: does walking help for weight loss · how much walking for weight loss · is walking effective for weight loss
-   - Hard results page (Cleveland Clinic, WW, AARP): win with a specific angle and the after-meal link.
-4. `steps-a-day-to-lose-weight` · Weight loss
-   - Primary: **steps a day to lose weight**
-   - Secondary: how many steps a day to lose weight; does 10k steps a day help lose weight
-5. `phone-addiction-symptoms` · Screen time
-   - Primary: **phone addiction symptoms**
-   - Secondary: phone addiction help; how to reduce phone addiction; causes; at night
-   - Questions: is phone addiction a real thing · what causes phone addiction · how to reduce phone addiction
-6. `steps-a-day-by-age` · Walking
-   - Primary: **steps a day by age**
-7. `walking-after-eating-weight-loss` · Weight loss
-   - Primary: **walking after eating weight loss** (and digestion)
-8. `screen-time-before-bed` · Screen time
-   - Primary: **screen time before bed**
-9. `stop-scrolling` · Screen time
-   - Primary: **how to stop scrolling** (refresh the older doomscrolling post instead if it overlaps)
+Not queued: "steps a day to lose weight" and "stop scrolling" (older posts `/blog/steps-per-day-by-goal/` and `/blog/stop-doomscrolling/` already answer them).
+
+Queue refreshed 22 Dec 2026 from new keyword briefs (Google + DuckDuckGo autocomplete) and page-one checks:
+
+1. `walking-for-anxiety` · Walking
+   - Primary: **walking for anxiety**
+   - Secondary: walking for anxiety relief; walking to reduce anxiety; walking for anxiety and depression; walking in nature
+   - Questions: does walking help anxiety · how long should you walk for anxiety · is walking as good as other exercise for anxiety
+   - Page one is mostly wellness blogs plus one meta-analysis of randomised trials: winnable. Not a treatment; say when to see a doctor.
+2. `grayscale-iphone` · Screen time
+   - Primary: **grayscale iphone**
+   - Secondary: grayscale iphone setting; grayscale iphone benefits; turn on grayscale iphone; grayscale shortcut
+   - Questions: does grayscale reduce screen time · how do I turn my iPhone black and white
+   - Steps from Apple's support pages (Color Filters); effects only from studies. Page one: tech blogs and app listings (medium).
+3. `walking-in-winter-tips` · Walking
+   - Primary: **walking in winter tips**
+   - Secondary: walking in winter safety; walking on ice; cold weather walking; indoor walking ideas
+   - Seasonal: publish while it's winter. Safety facts from CDC winter-weather pages. Page one: AARP, Cleveland Clinic, WW, local governments (medium).
+4. `how-to-reduce-screen-time` · Screen time
+   - Primary: **how to reduce screen time**
+   - Secondary: reduce screen time tips; reduce screen time app; reduce screen time for adults
+   - Link to the older screen-time posts rather than repeating them. Page one: Healthline, Engadget, Calm, Inc (hard).
+5. `sitting-all-day` · Habits
+   - Primary: **sitting all day side effects**
+   - Secondary: sitting all day at work; is sitting all day bad for you; how to break up sitting
+   - WHO sedentary-behaviour guidance and the walking-break studies already cited on the blog.
+6. `walking-for-blood-pressure` · Walking
+   - Primary: **walking for blood pressure**
+   - Secondary: walking to lower blood pressure; blood pressure after walking
+   - Medical topic: CDC/AHA and peer-reviewed studies only; say when to see a doctor. Hard page.
+7. `focus-mode-iphone` · Screen time
+   - Primary: **focus mode iphone**
+   - Secondary: iphone focus mode tips; sleep focus; work focus
+   - Steps from Apple's support pages only, current iOS names.
+8. `japanese-walking-method` · Walking
+   - Primary: **japanese walking method** (interval walking: 3 minutes fast, 3 minutes slow)
+   - Secondary: japanese walking technique; japanese walking workout
+   - Source the original interval-walking trials, not the social-media trend.
+9. `calories-walking-a-mile` · Weight loss
+   - Primary: **calories walking a mile**
+   - Secondary: calories walking 1 hour; calories walking calculator
+   - Use only published figures (CDC, Compendium of Physical Activities); never invent a per-mile number.
+10. `steps-in-a-mile` · Walking
+    - Primary: **steps in a mile**
+    - Secondary: steps in a mile walking; steps in a mile by height
+    - Only published step-count research; give ranges, not a single made-up figure.
+11. `walking-vs-running` · Walking
+    - Primary: **walking vs running**
+    - Secondary: walking vs running which is better; walking vs running benefits
+    - Don't repeat the weight-loss post; link to it.
