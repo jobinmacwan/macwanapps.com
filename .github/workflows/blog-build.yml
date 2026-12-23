@@ -17,6 +17,7 @@ on:
       - 'images/blog/**'
       - 'apps/canada-citizenship/en/index.html'
       - 'apps/walkfirst/index.html'
+      - 'apps/rockiva/index.html'
   workflow_dispatch: {}
 
 permissions:

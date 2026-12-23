@@ -66,6 +66,39 @@ Published: `canadian-citizenship-ceremony`, `fail-canadian-citizenship-test`, `d
 15. `canadian-symbols-citizenship-test` · Discover Canada
     - Primary: **canadian symbols** (citizenship test)
 
+## Rockiva · Google gl=us
+
+No schedule yet: Jobin asks for these. First three written 23 Dec 2026:
+`how-to-identify-rocks`, `how-to-tell-if-a-rock-is-a-geode`,
+`how-to-tell-if-a-rock-is-a-meteorite`.
+
+Queue from keyword briefs (Google + DuckDuckGo autocomplete, 23 Dec 2026).
+Sources: geological surveys, NPS, universities, museums.
+
+1. `how-to-tell-if-a-crystal-is-real` · Crystals and gems
+   - Primary: **how to tell if a crystal is real**
+   - Questions: how to tell if a crystal is real or fake · real or glass · real or plastic
+2. `quartz-vs-glass` · Crystals and gems
+   - Primary: **quartz vs glass**
+   - Questions: is quartz harder than glass · how can you tell the difference between quartz and glass
+   - The brief mixes in lab glassware and cookware; stay on the mineral.
+3. `fools-gold-vs-real-gold` · Rock identification
+   - Primary: **fools gold vs real gold**
+   - Questions: how to tell fools gold from real gold · is fools gold real gold
+4. `how-to-identify-gemstones` · Crystals and gems
+   - Primary: **how to identify gemstones**
+   - Questions: at home · in the rough · real from fake
+   - Say when to see a gemologist; never put a value on a stone.
+5. `mohs-hardness-test-at-home` · Rock identification
+   - Primary: **mohs hardness test at home**
+   - Go deeper than step 3 of `how-to-identify-rocks`; link to it.
+6. `rock-identifier-app` · App news
+   - Primary: **rock identifier app**
+   - Questions: do rock identifier apps work · is there a free rock identifier app
+   - Closest to a download. USGS and Washington University both warn about photo identification: say so.
+7. `how-to-tell-if-a-rock-is-valuable` · Rock identification
+   - Primary: **how to tell if a rock is valuable**
+
 ## WalkFirst · Google gl=us
 
 Published: `walking-after-eating-blood-sugar`, `does-walking-count-as-exercise`, `walking-plan-for-beginners`, `do-app-blockers-work`, `app-blocker-iphone`, `walking-for-weight-loss`, `phone-addiction-symptoms`, `steps-a-day-by-age`, `walking-after-eating-weight-loss`, `screen-time-before-bed`, plus 11 older posts in `/blog/`.

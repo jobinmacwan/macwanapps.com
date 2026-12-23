@@ -54,6 +54,11 @@
 - [Introducing WalkFirst: your steps are the key to your apps](https://macwanapps.com/blog/introducing-walkfirst/): Why I built an app that blocks distracting apps until you've walked enough — and how Apple's Screen Time framework makes it possible fully on-device.
 <!-- blog:walkfirst:llms:end -->
 
+## Rockiva blog
+
+<!-- blog:rockiva:llms:start -->
+<!-- blog:rockiva:llms:end -->
+
 ## Other apps
 
 - [Australian Citizenship Test](https://macwanapps.com/apps/australia-citizenship/): iOS study app for the Australian citizenship test, checked against Our Common Bond.

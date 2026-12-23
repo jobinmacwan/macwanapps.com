@@ -44,6 +44,11 @@ SEEDS = {
         "walking", "walking after eating", "steps a day", "walking for weight loss",
         "screen time", "phone addiction", "stop scrolling", "app blocker",
     ]),
+    "rockiva": ("us", [
+        "how to identify rocks", "how to tell if a rock is", "how to identify crystals",
+        "how to identify gemstones", "geode", "meteorite", "rock identifier", "mohs hardness",
+        "quartz vs", "rockhounding",
+    ]),
 }
 QUESTIONS = ["how", "what", "when", "can", "is", "do", "why", "does", "which", "where"]
 NOISE = re.compile(r"walking dead|walking pneumonia|walking cane|walking boot|meme|lyrics|movie|"
