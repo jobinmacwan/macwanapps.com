@@ -4,9 +4,10 @@
 //   node _blog/covers.js --force    # redraw them all
 //
 // Reads _blog/posts/<app>/<slug>.html (cover_line, kicker), writes
-// images/blog/<app>-<slug>.png. Uses Playwright's Chromium. A post can use a
-// photo instead: drop images/blog/<app>-<slug>.png in by hand (and credit the
-// photographer in the post), and this script leaves it alone.
+// images/blog/<app>-<slug>.png. Uses Playwright's Chromium. These cards are
+// words only, with no mascot or icon, and stand in until the post has its
+// photo: save the photo over images/blog/<app>-<slug>.png (see README.md,
+// "Covers") and this script leaves it alone.
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
@@ -19,15 +20,16 @@ const THEMES = {
     brand: 'Canadian Citizenship - 2027 · Blog',
     accent: '#b8202d',
     bg: 'linear-gradient(160deg, #fbe9e7 0%, #fdf6f4 55%, #ffffff 100%)',
-    art: 'images/canada-citizenship-beaver-reading.png',
-    artWidth: 400,
   },
   walkfirst: {
     brand: 'WalkFirst · Blog',
     accent: '#b45309',
     bg: 'linear-gradient(160deg, #fdecd2 0%, #fff7ec 55%, #ffffff 100%)',
-    art: 'images/walkfirst-icon.png',
-    artWidth: 300,
+  },
+  rockiva: {
+    brand: 'Rockiva · Blog',
+    accent: '#a3491f',
+    bg: 'linear-gradient(160deg, #f1e4d3 0%, #faf5ee 55%, #ffffff 100%)',
   },
 };
 
@@ -45,10 +47,9 @@ function frontMatter(file) {
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function page(t, meta) {
-  const art = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, t.art)).toString('base64');
   const font = (w) => 'data:font/woff2;base64,' + fs.readFileSync(path.join(ROOT, `fonts/inter-${w}.woff2`)).toString('base64');
   const line = meta.cover_line || meta.title;
-  const size = line.length > 48 ? 62 : 72;
+  const size = line.length > 48 ? 76 : 92;
   return `<!doctype html><html><head><style>
 @font-face { font-family: Inter; font-weight: 400; src: url(${font(400)}); }
 @font-face { font-family: Inter; font-weight: 600; src: url(${font(600)}); }
@@ -62,11 +63,8 @@ body::before { content: ''; position: absolute; inset: 0;
 h1 { margin: 0; font-weight: 600; font-size: ${size}px; line-height: 1.08; letter-spacing: -0.03em; color: #17171a; }
 .brand { position: absolute; left: 72px; bottom: 44px; font-size: 22px; color: #55555c; }
 .url { position: absolute; right: 56px; bottom: 44px; font-size: 22px; color: #55555c; }
-img { position: relative; width: ${t.artWidth}px; height: auto; flex: none; border-radius: ${t.artWidth < 350 ? '64px' : '0'};
-  ${t.artWidth < 350 ? 'box-shadow: 0 20px 50px rgba(180,83,9,0.25);' : ''} }
 </style></head><body>
-<div class="text"><div class="kicker">${esc(meta.kicker)}</div><h1>${esc(line)}</h1></div>
-<img src="${art}" alt="">
+<div class="text"><div class="kicker">${esc(meta.kicker || meta.category)}</div><h1>${esc(line)}</h1></div>
 <div class="brand">${esc(t.brand)}</div><div class="url">macwanapps.com</div>
 </body></html>`;
 }
