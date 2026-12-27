@@ -1,12 +1,13 @@
 # Per-app blogs
 
-Two app blogs are built from this folder. GitHub Pages does not publish it,
+Three app blogs are built from this folder. GitHub Pages does not publish it,
 because the name starts with an underscore.
 
 | App | Blog page | Post sources |
 |---|---|---|
 | Canadian Citizenship - 2027 | `/apps/canada-citizenship/en/blog/` | `_blog/posts/canada/` |
 | WalkFirst | `/apps/walkfirst/blog/` | `_blog/posts/walkfirst/` |
+| Rockiva | `/apps/rockiva/blog/` | `_blog/posts/rockiva/` |
 
 WalkFirst's older posts stay at `/blog/<slug>/` (their URLs rank; don't move
 them). The WalkFirst blog page lists them alongside the new ones.
@@ -19,7 +20,8 @@ them). The WalkFirst blog page lists them alongside the new ones.
 2. Write `_blog/posts/<app>/<slug>.html`. Front matter and format are
    described at the top of `build.py`; copy an existing post. `category`
    is required.
-3. `node _blog/covers.js` makes the 1200x630 cover for any post without one.
+3. `node _blog/covers.js` makes a plain 1200x630 words-only card for any post
+   without a cover. It stands in until the photo is ready (see Covers below).
 4. `python3 _blog/build.py` regenerates the post pages, the blog page, the
    RSS feed, the sitemap entries, `llms.txt` and the "From the blog" block
    on the landing page. Use it to preview: `python3 -m http.server 8000`.
@@ -49,6 +51,8 @@ folders by hand; edit the source and rebuild.
   Canada) only. WalkFirst: CDC, WHO, peer-reviewed studies (PubMed), and for
   iPhone features (Screen Time, its limits, Downtime, Focus) Apple's own
   pages on support.apple.com, using the current iOS names and menu paths.
+  Rockiva: geological surveys, the National Park Service, universities and
+  museums, never rock-shop or hobby blogs.
   No invented statistics. If a fact can't be verified, leave it out.
 - **If a topic can't be sourced, take the next one.** Don't stop the run:
   draft the next topic in `topics.md` and say in the pull request which
@@ -60,11 +64,25 @@ folders by hand; edit the source and rebuild.
 - **Link internally:** 2+ links to related posts, plus the `<!-- cta -->`
   marker for the mid-article app box. The end box and the App Store badge
   are added by the builder.
-- **Photos:** the default cover is the generated card. To use a stock photo
-  instead, save it as `images/blog/<app>-<slug>.png` (1200x630) and credit the
-  photographer in the post.
+- **Rockiva is a first opinion.** Never say a photo proves what a rock is or
+  what it's worth. Point to a gemologist or geologist for valuable finds.
+- **No mascots on covers**, for any app. See Covers.
 - Plain, friendly English; Canadian spelling on the Canada blog ("practise"
   as a verb, "licence").
+
+## Covers
+
+Every post gets a realistic photo of its topic. No mascot, cartoon, app icon,
+logo or text in the picture, and no government emblem, flag-bearing document
+or real person's likeness that could look official.
+
+1. The writer puts one ready-to-paste ChatGPT image prompt in the pull
+   request description, under "Cover image needed before merging".
+2. Jobin makes the image in ChatGPT and sends it back.
+3. Check it (right topic, nothing misspelled or misleading), crop it to
+   1200x630, save it as `images/blog/<app>-<slug>.png` over the words-only
+   card, and add a `cover_alt:` line that describes the photo. For a stock
+   photo, credit the photographer in the post too.
 
 ## Schedule
 

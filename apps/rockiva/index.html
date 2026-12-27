@@ -63,19 +63,23 @@
 </script>
 <script src="/js/analytics.js" defer></script>
 </head>
-<body>
+<body class="theme-rockiva">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <nav>
   <div class="nav-inner">
-    <a href="/" class="brand"><img src="/images/ma-apple-touch-icon.png" alt="Macwan Apps">Macwan Apps</a>
+    <span class="brand-group">
+      <a href="/" class="nav-home" aria-label="Macwan Apps home" title="Macwan Apps"><img src="/images/ma-apple-touch-icon.png" alt="Macwan Apps"></a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="/apps/rockiva/" class="brand"><img src="/images/rockiva-icon.png" alt="Rockiva">Rockiva</a>
+    </span>
     <button class="hamburger" onclick="this.classList.toggle('open');document.querySelector('.nav-links').classList.toggle('open');" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
     <div class="nav-links">
       <a href="/#apps" class="active">Apps</a>
       <a href="/#about">About</a>
-      <a href="/blog/">Blog</a>
+      <a href="/apps/rockiva/blog/">Blog</a>
       <a href="/profile/">Founder</a>
       <a href="/support/">Support</a>
       <a href="https://apps.apple.com/app/rock-gem-identifier-rockiva/id6753161907" class="nav-cta">Get Rockiva</a>
@@ -132,6 +136,9 @@
     <img src="/images/rockiva-screen-discover.webp" alt="Rockiva discover screen with rock categories" loading="lazy">
   </div>
 </section>
+
+<!-- blog-latest:start -->
+<!-- blog-latest:end -->
 
 <section class="contact-section fade-in">
   <div class="section-label">Questions?</div>

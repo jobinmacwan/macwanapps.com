@@ -140,6 +140,41 @@ APPS = {
                    "introducing-walkfirst": "App news"},
         "latest_heading": "From the WalkFirst blog",
     },
+    "rockiva": {
+        "name": "Rockiva",
+        "landing": "apps/rockiva/index.html",
+        "landing_url": "/apps/rockiva/",
+        "blog_dir": "apps/rockiva/blog",
+        "lang": "en",
+        "locale": "en_US",
+        "itunes_id": "6753161907",
+        "store_url": "https://apps.apple.com/app/rock-gem-identifier-rockiva/id6753161907",
+        "blog_title": "Rockiva Blog",
+        "short_name": "Rockiva",
+        "hub_title": "Rockiva Blog: Identify Rocks, Crystals and Gems",
+        "categories": ["Rock identification", "Crystals and gems", "Rockhounding", "App news"],
+        "start_here": [],
+        "hub_h1": "Identify rocks, crystals and gems",
+        "hub_subtitle": "Simple tests, honest look-alike guides and rockhounding basics, from the developer "
+                        "of Rockiva.",
+        "hub_note": "Facts link to geological surveys, universities and museums. A photo or a home test is a "
+                    "first opinion: for anything valuable, ask a gemologist or geologist.",
+        "hub_description": "The Rockiva blog: how to identify rocks, crystals and gemstones at home, with "
+                           "simple tests, look-alikes and sources you can check.",
+        "nav_links": [
+            ("/apps/rockiva/", "The app", ""),
+            ("/apps/rockiva/blog/", "Blog", "blog"),
+            ("/support/", "Support", ""),
+        ],
+        "nav_cta": ("https://apps.apple.com/app/rock-gem-identifier-rockiva/id6753161907", "Get Rockiva"),
+        "cta_title": "Found something? Point Rockiva at it",
+        "cta_text": "Take a photo of a rock, crystal or gemstone and get a likely identification with a "
+                    "confidence score, hardness and composition, in 35 languages.",
+        "mid_cta": "Got a rock in your hand right now? <strong>Rockiva</strong> suggests what it is from a "
+                   "photo and shows how confident it is, so you know what to test next.",
+        "legacy": {"introducing-rockiva": "App news"},
+        "latest_heading": "From the Rockiva blog",
+    },
 }
 
 esc = html.escape
