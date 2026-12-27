@@ -12,6 +12,7 @@
 ## Canadian citizenship blog
 
 <!-- blog:canada:llms:start -->
+- [Canadian citizenship test exemption: who doesn't take the test, and how waivers work](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-test-exemption/): Canadian citizenship test exemption: under 18 and 55 or older are exempt automatically. Adults 18 to 54 can ask for a waiver or an accommodation.
 - [Discover Canada summary: the study guide chapter by chapter](https://macwanapps.com/apps/canada-citizenship/en/blog/discover-canada-summary/): Discover Canada summary notes for every chapter: rights, who we are, history, government, elections, justice, symbols, economy and regions.
 - [Discover Canada important dates: the years and days to know for the citizenship test](https://macwanapps.com/apps/canada-citizenship/en/blog/discover-canada-important-dates/): Discover Canada important dates in one place: Confederation in 1867, when each province joined, the wars, voting rights, symbols and annual holidays.
 - [Canadian citizenship test online: devices, webcam rules and what happens on the day](https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-test-online/): Canadian citizenship test online: which devices and browsers work, how the webcam check and ID photos go, the rules during the test, and common fixes.
@@ -35,6 +36,8 @@
 ## WalkFirst blog
 
 <!-- blog:walkfirst:llms:start -->
+- [Walking for anxiety: what the research says, and how long to walk](https://macwanapps.com/apps/walkfirst/blog/walking-for-anxiety/): Walking for anxiety helps: a review of 75 trials found walking eased anxiety symptoms. How long to walk, whether nature helps, and when to see a doctor.
+- [Grayscale iPhone: how to turn it on, and does it reduce screen time?](https://macwanapps.com/apps/walkfirst/blog/grayscale-iphone/): Grayscale iPhone mode makes apps less eye-catching. How to turn it on, a one-tap shortcut, and what studies found about its effect on screen time.
 - [Screen time before bed: what the research says, and when to switch off](https://macwanapps.com/apps/walkfirst/blog/screen-time-before-bed/): Screen time before bed is linked to later, shorter sleep. What the research says, whether Night Shift helps, and when to switch off for adults and kids.
 - [Walking after eating weight loss guide: does the timing really matter?](https://macwanapps.com/apps/walkfirst/blog/walking-after-eating-weight-loss/): Walking after eating weight loss facts: what an after-dinner walk burns, whether before or after meals is better, and what it does for digestion.
 - [Steps a day by age: a chart for children, teens, adults and over-60s](https://macwanapps.com/apps/walkfirst/blog/steps-a-day-by-age/): Steps a day by age: about 8,000 to 10,000 for adults under 60 and 6,000 to 8,000 for over-60s, plus figures for children and teens, in one chart.
@@ -61,6 +64,10 @@
 ## Rockiva blog
 
 <!-- blog:rockiva:llms:start -->
+- [How to tell if a rock is a meteorite: 7 checks you can do at home](https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-meteorite/): How to tell if a rock is a meteorite: check for a thin dark crust, a heavy feel and a magnet's pull, then rule out bubbles, quartz, layers and a streak.
+- [How to tell if a rock is a geode, with or without breaking it](https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-geode/): How to tell if a rock is a geode: look for a round shape, a lumpy, cauliflower-like surface and a light feel for its size. Then how to open it safely.
+- [How to identify rocks: a 5-step guide for beginners](https://macwanapps.com/apps/rockiva/blog/how-to-identify-rocks/): How to identify rocks at home in 5 steps: look for crystals, layers or bands, test hardness with a nail, check streak and luster, then confirm the name.
+- [Introducing Rockiva: point your camera at a rock, learn what it is](https://macwanapps.com/blog/introducing-rockiva/): An AI-powered rock and gem identifier that gives you real mineralogy instead of a guess — localized in 35 languages, including the AI's answers themselves.
 <!-- blog:rockiva:llms:end -->
 
 ## Other apps

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Rockiva Blog</title>
+  <link>https://macwanapps.com/apps/rockiva/blog/</link>
+  <description>The Rockiva blog: how to identify rocks, crystals and gemstones at home, with simple tests, look-alikes and sources you can check.</description>
+  <language>en</language>
+  <atom:link href="https://macwanapps.com/apps/rockiva/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>How to tell if a rock is a meteorite: 7 checks you can do at home</title>
+    <link>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-meteorite/</link>
+    <guid>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-meteorite/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <description>How to tell if a rock is a meteorite: check for a thin dark crust, a heavy feel and a magnet&#x27;s pull, then rule out bubbles, quartz, layers and a streak.</description>
+  </item>
+  <item>
+    <title>How to tell if a rock is a geode, with or without breaking it</title>
+    <link>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-geode/</link>
+    <guid>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-geode/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <description>How to tell if a rock is a geode: look for a round shape, a lumpy, cauliflower-like surface and a light feel for its size. Then how to open it safely.</description>
+  </item>
+  <item>
+    <title>How to identify rocks: a 5-step guide for beginners</title>
+    <link>https://macwanapps.com/apps/rockiva/blog/how-to-identify-rocks/</link>
+    <guid>https://macwanapps.com/apps/rockiva/blog/how-to-identify-rocks/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <description>How to identify rocks at home in 5 steps: look for crystals, layers or bands, test hardness with a nail, check streak and luster, then confirm the name.</description>
+  </item>
+  <item>
+    <title>Introducing Rockiva: point your camera at a rock, learn what it is</title>
+    <link>https://macwanapps.com/blog/introducing-rockiva/</link>
+    <guid>https://macwanapps.com/blog/introducing-rockiva/</guid>
+    <pubDate>Tue, 07 Jul 2026 09:00:00 +0000</pubDate>
+    <description>An AI-powered rock and gem identifier that gives you real mineralogy instead of a guess — localized in 35 languages, including the AI&#x27;s answers themselves.</description>
+  </item>
+</channel>
+</rss>

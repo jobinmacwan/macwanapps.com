@@ -235,9 +235,15 @@
   <!-- blog:canada:start -->
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/canadian-citizenship-test-exemption/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://macwanapps.com/apps/canada-citizenship/en/blog/discover-canada-summary/</loc>
@@ -327,9 +333,21 @@
   <!-- blog:walkfirst:start -->
   <url>
     <loc>https://macwanapps.com/apps/walkfirst/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/walkfirst/blog/walking-for-anxiety/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/walkfirst/blog/grayscale-iphone/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://macwanapps.com/apps/walkfirst/blog/screen-time-before-bed/</loc>
@@ -392,4 +410,30 @@
     <priority>0.7</priority>
   </url>
   <!-- blog:walkfirst:end -->
+  <!-- blog:rockiva:start -->
+  <url>
+    <loc>https://macwanapps.com/apps/rockiva/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-meteorite/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/rockiva/blog/how-to-tell-if-a-rock-is-a-geode/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://macwanapps.com/apps/rockiva/blog/how-to-identify-rocks/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- blog:rockiva:end -->
 </urlset>
